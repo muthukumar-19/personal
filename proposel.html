@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ramya ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3, #c084fc);
+    min-height: 100vh;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 35px 15px;
+    max-width: 950px;
+    margin: auto;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 48px);
+    margin: 20px 0;
+    text-shadow: 2px 3px 10px #a83270;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.frames {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px auto;
+}
+
+.frame {
+    background: white;
+    padding: 10px 10px 25px;
+    border-radius: 12px;
+    width: 210px;
+    box-shadow: 0 8px 20px #8d315c55;
+    transform: rotate(-3deg);
+    transition: 0.4s;
+}
+
+.frame:nth-child(2) {
+    transform: rotate(3deg);
+}
+
+.frame:hover {
+    transform: scale(1.08) rotate(0deg);
+}
+
+.frame img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.frame p {
+    color: #e83e8c;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.message {
+    background: #ffffff30;
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 20px;
+    margin: 25px auto;
+    max-width: 650px;
+    box-shadow: 0 5px 20px #7d245955;
+    line-height: 1.8;
+}
+
+button {
+    background: #ff1744;
+    color: white;
+    border: none;
+    padding: 16px 55px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #a0004080;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #e6004c;
+}
+
+#celebration {
+    display: none;
+    padding: 35px 15px;
+    animation: appear 1s ease;
+}
+
+#celebration h1 {
+    color: #fff;
+}
+
+#celebration p {
+    font-size: 22px;
+    line-height: 1.8;
+    margin: 20px;
+}
+
+.big-heart {
+    font-size: 90px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.floating {
+    position: fixed;
+    bottom: -40px;
+    font-size: 25px;
+    pointer-events: none;
+    animation: floatUp 6s linear forwards;
+    z-index: 10;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 600px) {
+    .container {
+        padding: 20px 12px;
+    }
+
+    .frame {
+        width: min(42vw, 175px);
+    }
+
+    .frame img {
+        height: 145px;
+    }
+
+    .message {
+        padding: 18px;
+        font-size: 15px;
+    }
+
+    button {
+        padding: 14px 45px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="proposal">
+
+    <h1>Hey Ramya ❤️</h1>
+
+    <p class="subtitle">
+        I have something special to tell you... 💕
+    </p>
+
+    <div class="frames">
+
+        <div class="frame">
+            <img src="1.jpeg" alt="Our special memory 1">
+            <p>Beautiful Memory ❤️</p>
+        </div>
+
+        <div class="frame">
+            <img src="2.jpeg" alt="Our special memory 2">
+            <p>Special Moments 💖</p>
+        </div>
+
+        <div class="frame">
+            <img src="3.jpeg" alt="Our special memory 3">
+            <p>Forever Memories 🌹</p>
+        </div>
+
+    </div>
+
+    <div class="message">
+        <h2>Dear Ramya 💗</h2>
+
+        <p>
+            You are someone who makes every moment special.
+            Your smile makes the world more beautiful.
+            I have something from my heart to ask you...
+        </p>
+
+        <h2>Will You Accept My Love? ❤️</h2>
+
+        <p>
+            I promise to respect you, care for you
+            and always make you smile. 🥰
+        </p>
+    </div>
+
+    <button onclick="sayYes()">YES ❤️</button>
+
+</div>
+
+
+<div id="celebration">
+
+    <div class="big-heart">❤️</div>
+
+    <h1>Yayyyyy Ramya! 🥹💕</h1>
+
+    <p>
+        You made this moment unforgettable! 💖
+        <br>
+        A beautiful new chapter begins...
+    </p>
+
+    <h1>You got Thangaman Paiyan! 😎❤️</h1>
+
+    <p>
+        Officially, the happiest moment ever! 🥰
+        <br>
+        Lots of love and happiness! 🌹
+    </p>
+
+    <div style="font-size:50px;">
+        🎈 🎉 💐 💝 🎊
+    </div>
+
+</div>
+
+
+<script>
+
+function sayYes() {
+
+    document.getElementById("proposal").style.display = "none";
+
+    document.getElementById("celebration").style.display = "block";
+
+    document.body.style.background =
+    "linear-gradient(135deg, #ff416c, #ff4b8b, #9b59b6)";
+
+    // Create floating hearts and celebrations
+
+    for(let i = 0; i < 50; i++) {
+
+        setTimeout(() => {
+
+            let heart = document.createElement("div");
+
+            heart.className = "floating";
+
+            let emojis = ["❤️", "💕", "💖", "🌹", "🎈", "💗", "✨"];
+
+            heart.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+            heart.style.left = Math.random() * 100 + "vw";
+
+            heart.style.animationDuration =
+            (3 + Math.random() * 4) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => heart.remove(), 7000);
+
+        }, i * 100);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
